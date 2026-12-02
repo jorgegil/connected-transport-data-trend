@@ -3,7 +3,7 @@ ogr2ogr \
   "PG:service=trend" \
   "WFS:https://geodata.scb.se/geoserver/stat/wfs?service=WFS&version=1.1.0&request=GetCapabilities" \
   "stat:befolkning_1km_2025" \
-  -nln raw.befolkning_1km_2025 \
+  -nln raw.scb_befolkning_1km_2025 \
   -lco GEOMETRY_NAME=geom \
   -lco FID=id \
   -lco SPATIAL_INDEX=GIST \
